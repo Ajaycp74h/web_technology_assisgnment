@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Grade Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎓 Student Grade Calculator</h1>
+
+    <p>Enter marks for five subjects</p>
+
+    <form id="gradeForm">
+
+        <div class="subject">
+            <label>Subject 1</label>
+            <input type="number"
+                   min="0"
+                   max="100"
+                   required>
+        </div>
+
+        <div class="subject">
+            <label>Subject 2</label>
+            <input type="number"
+                   min="0"
+                   max="100"
+                   required>
+        </div>
+
+        <div class="subject">
+            <label>Subject 3</label>
+            <input type="number"
+                   min="0"
+                   max="100"
+                   required>
+        </div>
+
+        <div class="subject">
+            <label>Subject 4</label>
+            <input type="number"
+                   min="0"
+                   max="100"
+                   required>
+        </div>
+
+        <div class="subject">
+            <label>Subject 5</label>
+            <input type="number"
+                   min="0"
+                   max="100"
+                   required>
+        </div>
+
+        <button type="submit">
+            Calculate Result
+        </button>
+
+    </form>
+
+
+    <div id="result">
+
+        <h2>Result</h2>
+
+        <div class="result-grid">
+
+            <div>
+                <span>Total</span>
+                <strong id="total">0</strong>
+            </div>
+
+            <div>
+                <span>Average</span>
+                <strong id="average">0</strong>
+            </div>
+
+            <div>
+                <span>Grade</span>
+                <strong id="grade">-</strong>
+            </div>
+
+            <div>
+                <span>Status</span>
+                <strong id="status">-</strong>
+            </div>
+
+        </div>
+
+        <button onclick="resetForm()">
+            Reset
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

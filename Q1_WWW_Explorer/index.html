@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Wide Web Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>WebExplorer</h2>
+
+        <div>
+            <a href="#internet">Internet</a>
+            <a href="#network">Networks</a>
+            <a href="#url">URL</a>
+            <a href="#browser">Browser</a>
+            <a href="#working">Working</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div>
+            <h1>Understanding the World Wide Web</h1>
+            <p>
+                Explore how the Internet, browsers, servers and websites
+                work together.
+            </p>
+
+            <button onclick="startTour()">Start Learning</button>
+        </div>
+
+        <div class="globe">🌐</div>
+    </section>
+</header>
+
+
+<main>
+
+<section id="internet" class="section">
+
+    <h2>🌐 Internet Overview</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Internet</h3>
+            <p>
+                A worldwide network connecting computers,
+                phones, servers and other devices.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>TCP/IP</h3>
+            <p>
+                A collection of communication protocols used
+                to transfer information across networks.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Communication</h3>
+            <p>
+                Devices communicate by sending and receiving
+                packets of data.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="network" class="section dark">
+
+    <h2>💻 Computer Network Concepts</h2>
+
+    <div class="network">
+
+        <div class="device">💻<span>Client</span></div>
+
+        <div class="line">→</div>
+
+        <div class="device">📡<span>Router</span></div>
+
+        <div class="line">→</div>
+
+        <div class="device">🌐<span>Internet</span></div>
+
+        <div class="line">→</div>
+
+        <div class="device">🖥️<span>Server</span></div>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>IP Address</h3>
+            <p>Identifies a device on a network.</p>
+        </div>
+
+        <div class="card">
+            <h3>Router</h3>
+            <p>Forwards data between different networks.</p>
+        </div>
+
+        <div class="card">
+            <h3>DNS</h3>
+            <p>Converts domain names into IP addresses.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="url" class="section">
+
+    <h2>🔗 URL Structure</h2>
+
+    <div class="url-box">
+
+        <div class="url">
+            https://www.example.com/products/index.html
+        </div>
+
+        <div class="url-parts">
+
+            <span>
+                <b>https://</b>
+                Protocol
+            </span>
+
+            <span>
+                <b>www</b>
+                Subdomain
+            </span>
+
+            <span>
+                <b>example.com</b>
+                Domain
+            </span>
+
+            <span>
+                <b>/products/</b>
+                Path
+            </span>
+
+            <span>
+                <b>index.html</b>
+                Resource
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="browser" class="section dark">
+
+    <h2>🌍 Browser & Web Server</h2>
+
+    <div class="comparison">
+
+        <div class="box">
+            <h3>🌍 Web Browser</h3>
+
+            <ul>
+                <li>Chrome</li>
+                <li>Firefox</li>
+                <li>Edge</li>
+                <li>Safari</li>
+            </ul>
+        </div>
+
+        <div class="arrow">⇄</div>
+
+        <div class="box">
+            <h3>🖥️ Web Server</h3>
+
+            <ul>
+                <li>Apache</li>
+                <li>Nginx</li>
+                <li>IIS</li>
+                <li>Node.js</li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="working" class="section">
+
+    <h2>⚙️ How a Website Works</h2>
+
+    <div class="steps">
+
+        <div>1️⃣<br><b>Enter URL</b></div>
+        <div>⬇️</div>
+        <div>2️⃣<br><b>DNS Lookup</b></div>
+        <div>⬇️</div>
+        <div>3️⃣<br><b>Server Request</b></div>
+        <div>⬇️</div>
+        <div>4️⃣<br><b>Server Response</b></div>
+        <div>⬇️</div>
+        <div>5️⃣<br><b>Web Page</b></div>
+
+    </div>
+
+</section>
+
+
+<section class="section">
+
+    <h2>⚡ Client-Side vs Server-Side</h2>
+
+    <table>
+
+        <tr>
+            <th>Client-Side</th>
+            <th>Server-Side</th>
+        </tr>
+
+        <tr>
+            <td>Runs in browser</td>
+            <td>Runs on server</td>
+        </tr>
+
+        <tr>
+            <td>JavaScript</td>
+            <td>PHP / Java / Python / Node.js</td>
+        </tr>
+
+        <tr>
+            <td>Handles UI interaction</td>
+            <td>Handles database and business logic</td>
+        </tr>
+
+    </table>
+
+</section>
+
+</main>
+
+
+<footer>
+    <p>WebExplorer © 2026 | Web Technology Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

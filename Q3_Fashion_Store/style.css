@@ -1,0 +1,173 @@
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+}
+
+nav {
+    background: #111;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+nav button {
+    width: auto;
+    margin: 0;
+    padding: 10px 15px;
+}
+
+button {
+    background: #111;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e11d48;
+}
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+
+    background:
+        linear-gradient(
+            90deg,
+            #000b,
+            #0002
+        ),
+        linear-gradient(
+            120deg,
+            #f97316,
+            #ec4899
+        );
+
+    color: white;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin: 10px 0;
+    animation: slide 1.5s;
+}
+
+.hero span {
+    color: #facc15;
+}
+
+@keyframes slide {
+
+    from {
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+}
+
+#products {
+    padding: 70px 8%;
+}
+
+.title {
+    text-align: center;
+    font-size: 35px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 25px;
+}
+
+.product {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px #0002;
+}
+
+.image {
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+    background: #f1f5f9;
+    border-radius: 10px;
+}
+
+.offer {
+    text-align: center;
+    padding: 70px;
+    background: #111;
+    color: white;
+}
+
+.offer h2 {
+    font-size: 40px;
+}
+
+footer {
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+@media(max-width: 900px) {
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+}

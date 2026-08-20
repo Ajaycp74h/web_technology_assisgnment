@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>StyleHub Fashion</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <nav>
+
+        <h2>StyleHub</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#offers">Offers</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <button onclick="showCart()">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </button>
+
+    </nav>
+
+</header>
+
+
+<section id="home" class="hero">
+
+    <div>
+
+        <p>NEW COLLECTION 2026</p>
+
+        <h1>
+            Dress Your
+            <span>Dreams</span>
+        </h1>
+
+        <p>
+            Discover premium fashion products
+            at affordable prices.
+        </p>
+
+        <button onclick="scrollProducts()">
+            Shop Collection
+        </button>
+
+    </div>
+
+</section>
+
+
+<section id="products">
+
+    <h2 class="title">Featured Products</h2>
+
+    <div class="products">
+
+        <div class="product">
+
+            <div class="image">👕</div>
+
+            <h3>Premium T-Shirt</h3>
+
+            <p>Comfortable cotton T-shirt</p>
+
+            <h3>₹799</h3>
+
+            <button onclick="addCart(799)">
+                Add to Cart
+            </button>
+
+        </div>
+
+
+        <div class="product">
+
+            <div class="image">👗</div>
+
+            <h3>Elegant Dress</h3>
+
+            <p>Modern women's fashion dress</p>
+
+            <h3>₹1499</h3>
+
+            <button onclick="addCart(1499)">
+                Add to Cart
+            </button>
+
+        </div>
+
+
+        <div class="product">
+
+            <div class="image">👟</div>
+
+            <h3>Urban Sneakers</h3>
+
+            <p>Stylish everyday sneakers</p>
+
+            <h3>₹1999</h3>
+
+            <button onclick="addCart(1999)">
+                Add to Cart
+            </button>
+
+        </div>
+
+
+        <div class="product">
+
+            <div class="image">🧥</div>
+
+            <h3>Classic Jacket</h3>
+
+            <p>Premium winter jacket</p>
+
+            <h3>₹2499</h3>
+
+            <button onclick="addCart(2499)">
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="offers" class="offer">
+
+    <h2>🔥 SPECIAL OFFER</h2>
+
+    <p>Get 20% OFF on selected products</p>
+
+    <button onclick="showOffer()">
+        View Offer
+    </button>
+
+</section>
+
+
+<footer id="contact">
+
+    <h2>StyleHub</h2>
+
+    <p>Fashion for everyone.</p>
+
+    <p>© 2026 StyleHub</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
